@@ -35,13 +35,11 @@
 
 | Файл | Содержание |
 |---|---|
-| `01_create_database.sql` | создание базы `delivery_service` |
-| `02_create_tables.sql` | создание таблиц (`CREATE TABLE`) |
-| `03_insert_data.sql` | тестовые данные (`INSERT`) |
-| `04_business_functions.sql` | бизнес-функции (`INSERT`, `UPDATE`, `DELETE`) |
-| `05_select_queries.sql` | простые запросы `SELECT` (`WHERE`, `ORDER BY`, `LIKE`, `BETWEEN`, `IN`, `LIMIT`) |
-| `06_aggregates.sql` | агрегатные функции (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) и `GROUP BY`, `HAVING` |
-| `00_full_script.sql` | весь код одним файлом |
+| `create_database.sql` | создание базы `delivery_service` |
+| `create_tables.sql` | создание таблиц (`CREATE TABLE`) |
+| `insert_data.sql` | тестовые данные (`INSERT`) |
+| `select_queries.sql` | простые запросы `SELECT` (`WHERE`, `ORDER BY`, `LIKE`, `BETWEEN`, `IN`, `LIMIT`) |
+| `aggregates.sql` | агрегатные функции (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) и `GROUP BY`, `HAVING` |
 
 ## Как запустить
 
